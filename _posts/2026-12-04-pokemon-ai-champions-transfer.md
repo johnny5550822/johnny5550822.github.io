@@ -269,7 +269,7 @@ I deployed the frozen SD2.4 model with F-C, BSS-8-v1 and JPP-1 under the account
 On November 23, it reached the preset 1500-Elo stopping target. A later official archived bot-inclusive leaderboard captured it at #42.
 
 <figure>
-  <a href="/assets/img/posts/littlestar-part2/fig10_rank42_fantastic_includebots.png" title="Open full size"><img src="/assets/img/posts/littlestar-part2/fig10_rank42_fantastic_includebots.png" alt="Archived official bot-inclusive leaderboard, fantastic_slowbro highlighted at #42" width="680" height="708" loading="lazy"></a>
+  <a href="/assets/img/posts/littlestar-part2/rank42_fantastic_slowbro_highlighted.png" title="Open full size"><img src="/assets/img/posts/littlestar-part2/rank42_fantastic_slowbro_highlighted.png" alt="Archived official bot-inclusive leaderboard, fantastic_slowbro highlighted at #42" width="680" height="708" loading="lazy"></a>
   <figcaption><strong>Figure 9.</strong> Rows #33–#50 of the official bot-inclusive Reg M-C leaderboard as archived on November 23, 2026 at 2:28 PM PST, with <code>fantastic_slowbro</code> highlighted at #42 (Elo 1504, GXE 62.2%, Glicko 1594 ± 25). This is a rendering of the unmodified official JSON response, not a browser screenshot; no screenshot of the bot-inclusive list was archived. The default leaderboard hides bot accounts.</figcaption>
 </figure>
 

@@ -22,6 +22,8 @@ doi: "10.5281/zenodo.24435628"
 - [References](#references)
 
 > **If you find this useful, please cite it.** I plan to open-source the LittleStar code soon and to write up the methods as a paper. Until then, if this post or its methods help your work, please cite this blog post (DOI: [10.5281/zenodo.24435628](https://doi.org/10.5281/zenodo.24435628); a BibTeX entry is at [the end](#the-ending-is-also-the-beginning)). Once the paper is out, please cite the paper.
+>
+> **Part II is out:** [*Can My Pokémon AI Play a Different Game?*](/blog/pokemon-ai-champions-transfer/) tests whether this agent transfers to Pokémon Champions.
 
 ---
 
@@ -576,6 +578,8 @@ For me, the most rewarding part isn't the screenshot. It's that a small, careful
 I'm an AI researcher passionate about healthcare, machine learning, and technology that helps people. This project was how I kept learning in my spare time, and this post is how I share it. If you're thinking about a side project like this: pick a game you love, borrow from the giants, measure honestly, and just start.
 
 The research continued after October 20, with stronger search, opponent modeling, and the new opt-in ladder. That's a story for the next post.
+
+**Update:** [Part II, *Can My Pokémon AI Play a Different Game?*](/blog/pokemon-ai-champions-transfer/), follows this agent into Pokémon Champions Battle Stadium Singles, where the frozen OU networks reached #42 on the bot-inclusive Regulation M-C ladder.
 
 **What's next, and how to cite.** I plan to **open-source the LittleStar repository** soon and to **write the methods up as a paper**. For now, if you found this post interesting or its methods useful, please cite it:
 

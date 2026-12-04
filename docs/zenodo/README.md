@@ -35,3 +35,32 @@ better than to bare URLs. `docs/` is excluded from the build, so nothing here is
 **License choice.** CC BY 4.0 covers the text and your own figures. The Pokémon Showdown screenshots and Pokémon sprites are
 third-party material, so the notes field excludes them. If you prefer a different license (for example CC BY-NC 4.0), change
 `license` before publishing.
+
+---
+
+## Part II: "Can My Pokémon AI Play a Different Game?"
+
+> **Status (2026-12-04):** DOI **10.5281/zenodo.24829468** reserved by Johnny and added to the post (front matter,
+> `citation_doi`, callout, BibTeX) and to the JSON. The final PDF is `littlestar-pokemon-ai-part2-v1.0.0.pdf` in this folder.
+> **Not published:** do not merge the post PR, deploy, or publish on Zenodo until Johnny and ChatGPT approve the rendered article.
+> If the post goes live on a date other than 2026-12-04, rename the post file, update `publication_date`, and reprint the PDF.
+
+**Files**
+- `pokemon-ai-champions-transfer.metadata.json`: record fields. `publication_date` is a `YYYY-MM-DD` placeholder; set it to the
+  post's publish date (now 2026-12-04, the post file date). The record `continues` Part I (`10.5281/zenodo.24435628`).
+- `../../scripts/print-post-pdf.sh`: the same PDF printer as Part I.
+
+**Order (same as Part I)**
+1. Johnny reserves the DOI on Zenodo (**New upload → Reserve DOI**) and sends it to Claude.
+2. Claude adds the DOI in three places, in one commit on the post PR:
+   - `doi: "10.5281/zenodo.NNNNNNNN"` in the post front matter (replaces the commented placeholder). The header link and the
+     `citation_doi` meta tag follow automatically.
+   - `doi = {10.5281/zenodo.NNNNNNNN},` in the BibTeX block under **How to cite**.
+   - The DOI in the opening callout and the How-to-cite paragraph.
+   - If the publish date differs from the filename date (`2026-12-04`), rename the post file. The URL does not change
+     (`permalink: /blog/:title/`), but the displayed date, `citation_publication_date` and BibTeX `month` do.
+3. After approval: merge, deploy, check the live URL.
+4. Print: `scripts/print-post-pdf.sh /blog/pokemon-ai-champions-transfer/ littlestar-pokemon-ai-part2-v1.0.0.pdf`, move it here, and
+   check that every figure (13) and the CVaR equation appear in the PDF.
+5. Johnny fills the Zenodo form from the JSON, uploads the PDF and publishes.
+6. Optional: on the Part I record, edit metadata only (files stay frozen) to add the Part II DOI with relation *is continued by*.

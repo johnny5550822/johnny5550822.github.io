@@ -304,6 +304,12 @@ img { max-width: 100%; }
 @media print {
   .site-header, .site-footer, .post-nav, .post-back, .skip-link, .theme-toggle { display: none; }
   body { background: #fff; color: #000; }
+  /* Archival PDFs: nothing may be clipped by on-screen horizontal scrolling. */
+  .prose pre { white-space: pre-wrap; overflow-wrap: anywhere; overflow: visible; }
+  .prose table { display: table; width: 100%; max-width: 100%; overflow: visible; }
+  .prose figure, .prose tr, .prose pre, .prose table { break-inside: avoid; }
+  .prose p:has(+ table) { break-after: avoid; }
+  .prose h2, .prose h3 { break-after: avoid; }
 }
 :root[data-theme="dark"] .pub-thumb img, :root[data-theme="dark"] .role-logo img, :root[data-theme="dark"] .intern-logo img { opacity: .94; }
 @media (max-width: 640px) { .pub-title { line-height: 1.38; } .pub-authors { font-size: 12.5px; } }

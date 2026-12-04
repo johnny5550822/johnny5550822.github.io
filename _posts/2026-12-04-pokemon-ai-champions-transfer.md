@@ -387,7 +387,7 @@ A tester's observations motivated a critic audit across 1,965 live SD2.6 battles
 
 <figure>
   <a href="/assets/img/posts/littlestar-part2/fig07_search_results.svg" title="Open full size"><img src="/assets/img/posts/littlestar-part2/fig07_search_results.svg" alt="Adaptive search effects and uncertainty" width="960" height="390" loading="lazy"></a>
-  <figcaption><strong>Figure 13.</strong> H5 gameplay differences relative to production search (200 matched slots per arm). 4× compute: −5.0 pp [−12.5, 2.5], with failed opponent-compute parity (+15.6% iterations); tested gap-adaptive rule: −11.0 pp [−19.5, −2.5], with a smaller opponent-compute gap (+3.2%; this study set no parity threshold).</figcaption>
+  <figcaption><strong>Figure 13.</strong> H5 gameplay differences relative to production search (200 matched slots per arm). 4× compute: −5.0 pp [−12.5, 2.5], confounded by opponent compute (Foul Play +15.6% iterations, above the 10% criterion used in Phase 2); tested gap-adaptive rule: −11.0 pp [−19.5, −2.5], with a smaller opponent-compute gap (+3.2%; this study set no parity threshold).</figcaption>
 </figure>
 
 I kept the production critic and search budget. The experiments did not establish a gameplay advantage for added compute, and the tested adaptive rule was worse. I see search optimism and opponent-prior reliability as future research questions, not reasons to assume that a larger search will automatically improve the agent.

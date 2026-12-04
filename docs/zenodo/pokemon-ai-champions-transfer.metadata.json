@@ -2,14 +2,17 @@
   "metadata": {
     "upload_type": "publication",
     "publication_type": "other",
+    "doi": "10.5281/zenodo.24829468",
     "title": "Can My Pokémon AI Play a Different Game? Zero-Shot Transfer from Top 25 in Gen 9 OU to Top 50 in Pokémon Champions, and Beyond",
     "creators": [
-      { "name": "Ho, King Chung (Johnny)" }
+      {
+        "name": "Ho, King Chung (Johnny)"
+      }
     ],
     "description": "<p>Part II of a first-person technical blog series from Team LittleStar. It asks whether a compact Pokémon battle agent trained for Pokémon Showdown's Gen 9 OU format (a 12.76M-parameter policy and a same-architecture critic, SD2.4) can be reused in Pokémon Champions Battle Stadium Singles (BSS) Regulation M-C on Pokémon Showdown, where players register six Pokémon but bring three, battle at level 50 and use Mega Evolution instead of Terastallization.</p><p>The post covers three approaches: (I) zero-shot frozen-weight transfer with a target-format rules interface and an adapted simulator search (F-C); (II) agent-level domain adaptation through staged repertoire screening (BSS-8-v1) and JPP-1, a game-theoretic joint team-preview planner that combines a critic-initialised payoff matrix, QRE-inspired smoothed opponent responses, CVaR risk adjustment and targeted simulator rollouts; and (III) supervised fine-tuning with a fixed search teacher followed by recursive search-guided self-play (SD2.5 to SD2.8). With the OU networks unchanged, the agent was captured at #237 and then, with BSS-8-v1 and JPP-1, at #42 (Elo 1503.58) on the official bot-inclusive Regulation M-C leaderboard. In a parity-controlled benchmark, JPP-1 with BSS-8-v1 improved win rate against Foul Play by +11.3 percentage points [5.1, 17.5]. Fine-tuning improved greedy head-to-head play, while searched gains from recursive self-play remained uncertain. Exploratory studies of smaller and adaptive repertoires and of additional search compute are reported with their limitations. Regulation M-D is mentioned only as future work.</p><p>This record archives version 1.0.0 of the post as published at the related URL.</p>",
     "version": "1.0.0",
     "language": "eng",
-    "publication_date": "YYYY-MM-DD",
+    "publication_date": "2026-12-04",
     "access_right": "open",
     "license": "cc-by-4.0",
     "keywords": [

@@ -40,12 +40,14 @@ third-party material, so the notes field excludes them. If you prefer a differen
 
 ## Part II: "Can My Pokémon AI Play a Different Game?"
 
-> **Status (2026-12-04):** prepared, **not published**. Post path `/blog/pokemon-ai-champions-transfer/`. No DOI yet. Do not
-> merge the post PR, deploy, or publish on Zenodo until Johnny and ChatGPT approve the final rendered article.
+> **Status (2026-12-04):** DOI **10.5281/zenodo.24829468** reserved by Johnny and added to the post (front matter,
+> `citation_doi`, callout, BibTeX) and to the JSON. The final PDF is `littlestar-pokemon-ai-part2-v1.0.0.pdf` in this folder.
+> **Not published:** do not merge the post PR, deploy, or publish on Zenodo until Johnny and ChatGPT approve the rendered article.
+> If the post goes live on a date other than 2026-12-04, rename the post file, update `publication_date`, and reprint the PDF.
 
 **Files**
 - `pokemon-ai-champions-transfer.metadata.json`: record fields. `publication_date` is a `YYYY-MM-DD` placeholder; set it to the
-  post's publish date. The record `continues` Part I (`10.5281/zenodo.24435628`).
+  post's publish date (now 2026-12-04, the post file date). The record `continues` Part I (`10.5281/zenodo.24435628`).
 - `../../scripts/print-post-pdf.sh`: the same PDF printer as Part I.
 
 **Order (same as Part I)**

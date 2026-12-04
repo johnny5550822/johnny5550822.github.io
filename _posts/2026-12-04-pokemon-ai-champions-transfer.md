@@ -2,12 +2,12 @@
 title: "Can My Pokémon AI Play a Different Game?"
 description: "Zero-Shot Transfer from Top 25 in Gen 9 OU to Top 50 in Pokémon Champions, and Beyond"
 tags: [Transfer learning, Game theory, Search, Pokémon]
-# doi: "10.5281/zenodo.NNNNNNNN"   # add when the reserved Zenodo DOI is known
+doi: "10.5281/zenodo.24829468"
 ---
 
 *Part II of the Team LittleStar series · Regulation M-C retrospective*
 
-> **This is Part II.** [Part I](/blog/pokemon-ai-on-a-macbook/) covers how I trained the agent in Gen 9 OU on a MacBook, from imitation learning to search-guided distillation. **If you find this useful, please cite it** (a BibTeX entry is in [How to cite](#how-to-cite)).
+> **This is Part II.** [Part I](/blog/pokemon-ai-on-a-macbook/) covers how I trained the agent in Gen 9 OU on a MacBook, from imitation learning to search-guided distillation. **If you find this useful, please cite it** (a BibTeX entry is in [How to cite](#how-to-cite); DOI: [10.5281/zenodo.24829468](https://doi.org/10.5281/zenodo.24829468)).
 
 ---
 
@@ -446,7 +446,7 @@ Thank you to the Pokémon Showdown, Metamon and Foul Play communities, and to th
 
 ## How to cite {#how-to-cite}
 
-If you found this post interesting or its methods useful, please cite it. For the Gen 9 OU training methods, please also cite [Part I](https://doi.org/10.5281/zenodo.24435628).
+If you found this post interesting or its methods useful, please cite it (DOI: [10.5281/zenodo.24829468](https://doi.org/10.5281/zenodo.24829468)). For the Gen 9 OU training methods, please also cite [Part I](https://doi.org/10.5281/zenodo.24435628).
 
 ```bibtex
 @misc{ho2026littlestar2,
@@ -454,6 +454,7 @@ If you found this post interesting or its methods useful, please cite it. For th
   title        = {Can My Pok{\'e}mon {AI} Play a Different Game? Zero-Shot Transfer from Top 25 in Gen 9 {OU} to Top 50 in Pok{\'e}mon Champions, and Beyond},
   year         = {2026},
   month        = dec,
+  doi          = {10.5281/zenodo.24829468},
   howpublished = {Blog post, \url{https://johnny5550822.github.io/blog/pokemon-ai-champions-transfer/}},
   note         = {Team LittleStar, Part II}
 }

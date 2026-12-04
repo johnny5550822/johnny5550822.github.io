@@ -37,7 +37,7 @@ In machine learning, **transfer learning** is the idea of reusing knowledge lear
 
 My answer came in two stages. First, I adapted the bot to play legally in BSS and immediately began evaluating and deploying the frozen model. Then I optimized the agent for the new domain using target-format benchmark games, repertoire screening, opponent usage statistics and a new game-theoretic preview planner. That second stage required experimentation and simulation, but **no supervised fine-tuning or self-play training of the deployed SD2.4 weights**. A separate Mega-aware training pilot was explored, but was not used for the Top-50 result. Only in the later learning track did I update the inherited networks.
 
-In [my previous blog](/blog/pokemon-ai-on-a-macbook/), I described how I went from imitation learning to reinforcement learning and search-guided distillation on a MacBook Pro and a small CPU server. My original ambition had been to make the Top 500. I ended up with two documented Top-25 appearances in Gen 9 OU, at #21 and #22. This time I wanted to ask a different question: if I changed the environment, how much of what the AI had learned would still be useful?
+In [my previous blog](/blog/pokemon-ai-on-a-macbook/) [1], I described how I went from imitation learning to reinforcement learning and search-guided distillation on a MacBook Pro and a small CPU server. My original ambition had been to make the Top 500. I ended up with two documented Top-25 appearances in Gen 9 OU, at #21 and #22. This time I wanted to ask a different question: if I changed the environment, how much of what the AI had learned would still be useful?
 
 <figure>
   <a href="/assets/img/posts/littlestar-part2/fig01_transfer_overview.svg" title="Open full size"><img src="/assets/img/posts/littlestar-part2/fig01_transfer_overview.svg" alt="Two documented milestones, under different ladder rules" width="960" height="340" loading="lazy"></a>
@@ -121,7 +121,7 @@ Think of the policy as suggesting where to look and the critic as assessing how 
 
 ### Roadblock #1: Is search actually making my agent stronger? {#roadblock-1-is-search-actually-making-my-agent-stronger}
 
-I compared the frozen model with and without search against Foul Play, a reference Pokémon agent. The initial numbers were encouraging.
+I compared the frozen model with and without search against Foul Play, a reference Pokémon agent [7]. The initial numbers were encouraging.
 
 **Table 3. Frozen-weight baseline evaluation against Foul Play.**
 
@@ -132,7 +132,7 @@ I compared the frozen model with and without search against Foul Play, a referen
 | Greedy rerun | 42.5% | 37.0–48.0% |
 | Frozen policy + F-C | 54.2% | 48.5–60.1% |
 
-The first result looked exciting: F-C won 54.2%, compared with 42.5% for the greedy rerun, a gain of 11.72 percentage points. But I needed to answer one question before attributing this gain to search: **was my opponent equally strong in both experiments?** Both agents were running computationally expensive searches on shared CPU resources. Foul Play completed 13.8% fewer search iterations against F-C than against the greedy rerun, exceeding our prespecified 10% tolerance. Resource contention is a plausible explanation, not a separately established cause. So I could not distinguish the improvement from the possible effect of a weaker opponent search. This is why the Phase 1 win-rate contrast is descriptive, rather than confirmatory evidence. The problem was experimental fairness, not that the transferred agent failed to play.
+The first result looked exciting: F-C won 54.2%, compared with 42.5% for the greedy rerun, a gain of 11.72 percentage points. But I needed to answer one question before attributing this gain to search: **was my opponent equally strong in both experiments?** In the F-C arm, both my agent and Foul Play were running computationally expensive searches on shared CPU resources. Foul Play completed 13.8% fewer search iterations against F-C than against the greedy rerun, exceeding our prespecified 10% tolerance. Resource contention is a plausible explanation, not a separately established cause. So I could not distinguish the improvement from the possible effect of a weaker opponent search. This is why the Phase 1 win-rate contrast is descriptive, rather than confirmatory evidence. The problem was experimental fairness, not that the transferred agent failed to play.
 
 The engineering outcome was more encouraging: the tests completed without game-ending illegal actions or timeout losses, and the hidden-world legality tests passed. The learned agent was operating in the new format. Whether its search made it stronger was a separate question.
 

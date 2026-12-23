@@ -64,3 +64,22 @@ third-party material, so the notes field excludes them. If you prefer a differen
    check that every figure (13) and the CVaR equation appear in the PDF.
 5. Johnny fills the Zenodo form from the JSON, uploads the PDF and publishes.
 6. Optional: on the Part I record, edit metadata only (files stay frozen) to add the Part II DOI with relation *is continued by*.
+
+---
+
+## Part III: "From a Pokémon AI on a MacBook to a Real-Time Strategic Assistant!"
+
+> **Status (2026-12-23):** no DOI reserved yet. `littlestar-pokemon-ai-part3-v1.0.0-predoi.pdf` is a preview printed without a DOI:
+> **do not upload it.** The upload file is printed after step 2.
+
+**Files**
+- `pokemon-ai-strategic-assistant.metadata.json`: record fields. It has no `doi` field until one is reserved. The record `continues`
+  Part II (`10.5281/zenodo.24829468`) and `references` Hayden Chiu's article (`10.5281/zenodo.24848399`).
+- The post has one figure (SVG).
+
+**Remaining steps**
+1. Johnny reserves the DOI on Zenodo (**New upload → Reserve DOI**) and sends it to Claude.
+2. Claude adds it to the post (front matter, opening callout, How to cite, BibTeX) and to the JSON in one PR, deploys, and prints
+   `scripts/print-post-pdf.sh /blog/pokemon-ai-strategic-assistant/ littlestar-pokemon-ai-part3-v1.0.0.pdf`, replacing the preview PDF.
+3. Johnny fills the Zenodo form from the JSON, uploads the final PDF and publishes.
+4. Optional: on the Part II record, edit metadata only to add the Part III DOI with relation *is continued by*.

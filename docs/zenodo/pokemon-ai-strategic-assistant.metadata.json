@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "other",
+    "title": "From a Pokémon AI on a MacBook to a Real-Time Strategic Assistant! Exploring Human–AI Collaboration Beyond the Simulator",
+    "creators": [
+      {
+        "name": "Ho, King Chung (Johnny)"
+      }
+    ],
+    "description": "<p>Part III of a first-person technical blog series from Team LittleStar, featuring the work of Hayden Chiu. It explores whether a compact Pokémon battle agent trained in an open-source simulator can act as a strategic partner for a human player instead of an autonomous player.</p><p>Hayden Chiu led the design, implementation and testing of Champions Bridge, a macOS tool that reads visible battle information from a mirrored phone display, reconstructs the battle state for the existing LittleStar model and search system, and shows suggested actions beside the game. The human player makes every decision and enters every action. The post describes this human-in-the-loop architecture and summarizes observations from Hayden Chiu's December 2, 2026 report on an earlier Regulation M-C exploration (a human-assisted season-high placement of approximately #3,700; suggestions at 1,308 of 1,350 live decisions). These are observations of a human-assisted system without a matched control; they are not evidence of advice accuracy, of improved player performance, or of an autonomous agent's strength. The post closes with a prospective research vision: a foundation model for strategic games.</p><p>This record archives version 1.0.0 of the post as published at the related URL.</p>",
+    "version": "1.0.0",
+    "language": "eng",
+    "publication_date": "2026-12-23",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "human-AI collaboration",
+      "human-in-the-loop",
+      "decision support",
+      "transfer learning",
+      "strategic games",
+      "Pokémon Showdown",
+      "Pokémon Champions",
+      "game AI"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://johnny5550822.github.io/blog/pokemon-ai-strategic-assistant/",
+        "relation": "isIdenticalTo",
+        "resource_type": "publication-other"
+      },
+      {
+        "identifier": "10.5281/zenodo.24829468",
+        "relation": "continues",
+        "resource_type": "publication-other"
+      },
+      {
+        "identifier": "10.5281/zenodo.24848399",
+        "relation": "references",
+        "resource_type": "publication-other"
+      }
+    ],
+    "notes": "Text and Figure 1 © King Chung (Johnny) Ho, licensed CC BY 4.0. Pokémon is a trademark of Nintendo, Creatures and GAME FREAK; no affiliation or endorsement is implied."
+  }
+}

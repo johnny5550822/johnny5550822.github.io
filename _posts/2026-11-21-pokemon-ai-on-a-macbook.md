@@ -23,7 +23,7 @@ doi: "10.5281/zenodo.24435628"
 
 > **If you find this useful, please cite it.** I plan to open-source the LittleStar code soon and to write up the methods as a paper. Until then, if this post or its methods help your work, please cite this blog post (DOI: [10.5281/zenodo.24435628](https://doi.org/10.5281/zenodo.24435628); a BibTeX entry is at [the end](#the-ending-is-also-the-beginning)). Once the paper is out, please cite the paper.
 >
-> **Part II is out:** [*Can My Pokémon AI Play a Different Game?*](/blog/pokemon-ai-champions-transfer/) tests whether this agent transfers to Pokémon Champions.
+> **Part II is out:** [*Can My Pokémon AI Play a Different Game?*](/blog/pokemon-ai-champions-transfer/) tests whether this agent transfers to Pokémon Champions. [Part III](/blog/pokemon-ai-strategic-assistant/) explores it as a real-time strategic assistant for a human player.
 
 ---
 

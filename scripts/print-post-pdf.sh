@@ -7,6 +7,8 @@ out=${2:?output pdf}
 chrome="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 port=4010
 JEKYLL_ENV=development bundle exec jekyll build --quiet
+# Site-relative links would otherwise be archived as http://localhost links.
+perl -pi -e 's{<a href="/}{<a href="https://johnny5550822.github.io/}g' "_site${url_path}index.html"
 bundle exec jekyll serve --skip-initial-build --no-watch --port "$port" >/dev/null 2>&1 &
 server=$!
 trap 'kill "$server" 2>/dev/null' EXIT

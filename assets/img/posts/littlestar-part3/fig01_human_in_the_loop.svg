@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 278" role="img" aria-labelledby="title desc">
+<title id="title">Human-in-the-loop strategic assistant</title>
+<desc id="desc">Visible game screen to Champions Bridge to Team LittleStar model and search, then a suggestion to the human, who manually acts in the game. No automated input.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#52677f"/></marker></defs>
+<rect width="920" height="278" rx="12" fill="#f7f9fc"/>
+<g font-family="system-ui, sans-serif" fill="#172b40">
+<text x="26" y="38" font-size="24" font-weight="700">From a game screen to a human decision</text>
+<g font-size="17" font-weight="700" text-anchor="middle">
+<rect x="26" y="76" width="184" height="116" rx="10" fill="#e5edf7" stroke="#91a8bd"/>
+<text x="118" y="109">Game screen</text><text x="118" y="140" font-size="15" font-weight="400">Visible battle</text><text x="118" y="160" font-size="15" font-weight="400">information</text>
+<rect x="253" y="76" width="184" height="116" rx="10" fill="#e3f3eb" stroke="#79ab91"/>
+<text x="345" y="109">Champions Bridge</text><text x="345" y="140" font-size="15" font-weight="400">OCR and event parsing</text><text x="345" y="160" font-size="15" font-weight="400">State reconstruction</text>
+<rect x="480" y="76" width="184" height="116" rx="10" fill="#e7e9fb" stroke="#9ca5d6"/>
+<text x="572" y="109">LittleStar agent</text><text x="572" y="140" font-size="15" font-weight="400">Policy and value</text><text x="572" y="160" font-size="15" font-weight="400">Strategic search</text>
+<rect x="707" y="76" width="184" height="116" rx="10" fill="#fff0d6" stroke="#c9a464"/>
+<text x="799" y="109">Human player</text><text x="799" y="140" font-size="15" font-weight="400">Reads suggestions</text><text x="799" y="160" font-size="15" font-weight="400">Decides what to do</text>
+</g>
+<g fill="none" stroke="#52677f" stroke-width="2.5" marker-end="url(#arrow)">
+<path d="M210 134H247"/><path d="M437 134H474"/><path d="M664 134H701"/>
+<path d="M799 192 V239 H118 V198" stroke-dasharray="6 4"/>
+</g>
+<rect x="228" y="221" width="464" height="35" rx="7" fill="#f7f9fc"/>
+<text x="460" y="244" font-size="16" font-weight="600" text-anchor="middle">Human manually enters action — no automated input</text>
+</g></svg>

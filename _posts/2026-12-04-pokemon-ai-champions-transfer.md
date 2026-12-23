@@ -8,6 +8,8 @@ doi: "10.5281/zenodo.24829468"
 *Part II of the Team LittleStar series · Regulation M-C retrospective*
 
 > **This is Part II.** [Part I](/blog/pokemon-ai-on-a-macbook/) covers how I trained the agent in Gen 9 OU on a MacBook, from imitation learning to search-guided distillation. **If you find this useful, please cite it** (a BibTeX entry is in [How to cite](#how-to-cite); DOI: [10.5281/zenodo.24829468](https://doi.org/10.5281/zenodo.24829468)).
+>
+> **Part III is out:** [*From a Pokémon AI on a MacBook to a Real-Time Strategic Assistant!*](/blog/pokemon-ai-strategic-assistant/) explores the agent as a strategic partner for a human player.
 
 ---
 
@@ -441,6 +443,8 @@ I am pleased that the answer to the second question was yes, in at least one mea
 My next research question is whether this knowledge can transfer again, from Regulation M-C to Regulation M-D, where the legal Pokémon and competitive environment change. That is future work for this article; no M-D results are included here.
 
 Thank you to the Pokémon Showdown, Metamon and Foul Play communities, and to the people who provided feedback on the agent. I also appreciate the role of my AI research collaborators throughout the project.
+
+**Update:** [Part III, *From a Pokémon AI on a MacBook to a Real-Time Strategic Assistant!*](/blog/pokemon-ai-strategic-assistant/), features Hayden Chiu's Champions Bridge, which turns this agent into a real-time assistant for a human player.
 
 ---
 
